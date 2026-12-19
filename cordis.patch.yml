@@ -1,0 +1,3 @@
+- insert:
+    - id: chiplet-tuner
+      name: '@local/chiplet-tuner'

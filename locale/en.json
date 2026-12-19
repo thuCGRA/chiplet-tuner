@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Chiplet Tuner console",
+    "description": "Run, monitor, and visualize chiplet_tuner experiments from one sidebar page: environment checks, run presets, live progress, objective curves, probe details, best hardware, run comparison, and the design ledger.",
+    "detail": "docs/DETAIL.md"
+  }
+}

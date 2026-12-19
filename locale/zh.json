@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "芯粒调优控制台",
+    "description": "在一个侧边栏页面里运行、监控并可视化 chiplet_tuner 实验：环境体检、运行预设、实时进度、目标曲线、探针明细、最优硬件、多组对比与台账查询。",
+    "detail": "docs/DETAIL.md"
+  }
+}
